@@ -1,0 +1,5 @@
+Data dari seluruh karyawan dikumpulkan disini
+Nama | Pendidikan | Umur
+Budi |    SMP     | 20  
+Adit |  kuliah    | 25  
+Agung|   kerja    | 45  
