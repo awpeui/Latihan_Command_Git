@@ -1,0 +1,3 @@
+ini adalah percobaan dari echo
+ini adlaha percobaan dari line kedua untuk echo
+15.33 percobaan dari command git
